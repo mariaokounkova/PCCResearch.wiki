@@ -1,3 +1,7 @@
+## Setting up ssh keys
+
+To set up your ssh, following [the instructions here](https://github.com/sxs-collaboration/spec/wiki/Configure-your-secure-shell) for "Create your keypair" and "Share your public key" (stop at "Configuring ssh", which we'll do after we've discussed vim. 
+
 ## Vim tutorial
 
 Before we ssh into wheeler, we'll need to edit our `.ssh/config` file. To edit files from the terminal, the easiest program to use is `vim`, which should be available on macs with xtools, and can be [added to windows](https://www.vim.org/download.php). 
@@ -37,9 +41,7 @@ which will forward X11 and our ssh agent to computers that we log into. Below th
 ```
 Host wheeler
   HostName wheeler.caltech.edu
-  ForwardX11 yes
   User mokounko
-  ForwardAgent yes
 ```
 
 where you replace `mokounko` with your username on wheeler. Your file should then look like
@@ -53,9 +55,7 @@ Host *
 
 Host wheeler
   HostName wheeler.caltech.edu
-  ForwardX11 yes
   User mokounko
-  ForwardAgent yes
 ```
 
 perhaps with additional entries for other computers you may be logging into. 
