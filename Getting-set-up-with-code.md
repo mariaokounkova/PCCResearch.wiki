@@ -62,6 +62,8 @@ perhaps with additional entries for other computers you may be logging into.
 
 ## Logging into wheeler
 
+[Here is some information ](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Computing-Resources) about wheeler, the SXS cluster!
+
 Once you have set up your `.ssh/config`, we can log into wheeler. Before doing this, you may need to setup your agent, calling
 
 ```ssh-add```
