@@ -86,7 +86,7 @@ For the `.SpEC` file creation, by `.SpEC` file on wheeler looks like:
 
 ```
 UseMakeColors = yes;
-TensorYlmDataBaseDir = /panfs/ds08/sxs/mokounko/.TensorYlmDB;
+TensorYlmDataBaseDir = /panfs/ds09/sxs/mokounko/.TensorYlmDB;
 EmailAddresses = m.okounkova@gmail.com;
 MaxMakeThreads = 24;
 TensorYlmDataBaseDir = ~/.TensorYlmDB;
