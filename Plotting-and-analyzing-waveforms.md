@@ -9,7 +9,7 @@ Once you have the repository, you'll want to generate waveforms for various EdGB
 If you run this on wheeler, you'll want to use the latest version of anaconda, by running `module unload python/anaconda2-4.1.1 && module load python/anaconda3-2019.10` 
 
 
-Once you have the waveforms for the parameters you're interested in, you can plot the waveforms in an interactive [jupyter](https://jupyter.org/) session by running  
+Once you have the waveforms for the parameters you're interested in, you can plot the waveforms in an interactive [jupyter](https://jupyter.org/) session on your computer by running  
 
 ```
 jupyter AnalyzeEDGBWaveforms.ipynb
