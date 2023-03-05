@@ -17,3 +17,5 @@ jupyter AnalyzeEDGBWaveforms.ipynb
 
 in the terminal, which will open a new jupyter notebook in your browser. 
 
+Try to reproduce Fig. 2 in [this paper](https://arxiv.org/pdf/2001.03571.pdf)! 
+
