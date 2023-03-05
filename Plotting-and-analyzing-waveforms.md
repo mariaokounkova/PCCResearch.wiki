@@ -15,7 +15,7 @@ Once you have the waveforms for the parameters you're interested in, you can plo
 jupyter AnalyzeEDGBWaveforms.ipynb
 ```
 
-in the terminal, which will open a new jupyter notebook in your browser. 
+in the terminal, which will open a new jupyter notebook in your browser. If you prefer to work on wheeler, you can open a jupyter notebook on wheeler following [the instructions here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Wheeler#jupyter-notebooks)
 
 Try to reproduce Fig. 2 in [this paper](https://arxiv.org/pdf/2001.03571.pdf)! 
 
