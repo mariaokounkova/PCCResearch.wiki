@@ -7,6 +7,10 @@ In order to do this using SpEC on wheeler, first make sure that you source the S
 
 ```source ~/spec/MakefileRules/this_machine.env```
 
+and add the SpEC executables to your bin using 
+
+```PATH=$PATH:~/spec/Support/bin```
+
 in the terminal, where `spec` is the directory where you have SpEC checked out and compiled. You can also add this line to your `.bashrc` file in your home directory so that you don't have to run it every time!
 
 To run a simulation, we do this in our _data_ directory (not our home directory), which is in
