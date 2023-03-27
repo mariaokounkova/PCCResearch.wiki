@@ -23,7 +23,7 @@ go into this directory, and make a new directory for your simulation with a nice
 
 and then go into that directory. 
 
-Now, we'll prepare initial data using the command (provided you've sourced the SpEC environment above), using 
+Now, we'll prepare initial data in our `MY_SIMULATION` directory (make sure you're in this directory!) using the command (provided you've sourced the SpEC environment above), using 
 
 ```PrepareID -t bbh2 -reduce-ecc```
 
