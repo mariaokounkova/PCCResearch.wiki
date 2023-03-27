@@ -68,6 +68,8 @@ Afterwards run `./StartJob.sh` to submit the initial data job.
 Then you can check the progress of your job using 
 
 ```ShowQueue```
+
+or the more advanced commands [here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Wheeler#job-manager)
 ## PCC Simulations
 
 Specify below the parameters you have chosen, the estimated merger time of your simulation, the estimated number of cycles for your simulation, as well as the directory it's located in on wheeler
