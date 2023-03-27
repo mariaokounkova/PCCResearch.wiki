@@ -51,9 +51,9 @@ Where we can choose `Omega0`, `adot`, and `D0` using the script
 
 ```ZeroEccParamsFromPN -h```
 
-which will give you the help options. We'll want to set it with `--NOrbits 5` or so, so we can do five or so orbits
+which will give you the help options. We'll want to set it with `--NOrbits 10` or so, so we can do five or so orbits
 
-```ZeroEccParamsFromPN --q YOUR_MASS_RATIO --chiA 0,0,0 --chiB 0,0,0 --NOrbits 5```
+```ZeroEccParamsFromPN --q YOUR_MASS_RATIO --chiA 0,0,0 --chiB 0,0,0 --NOrbits 10```
 
 this will give you values of `Omega0`, `adot`, and `D0` to use in the file. Also record the estimated merger time below! 
 
