@@ -61,6 +61,13 @@ which will give you the help options. We'll want to set it with `--NOrbits 10` o
 
 this will give you values of `Omega0`, `adot`, and `D0` to use in the file. Also record the estimated merger time below! 
 
+Modify Params.input as specified above
+You should not have to modify any other files but can do so if necessary.
+Afterwards run `./StartJob.sh` to submit the initial data job.
+
+Then you can check the progress of your job using 
+
+```ShowQueue``
 ## PCC Simulations
 
 Specify below the parameters you have chosen, the estimated merger time of your simulation, the estimated number of cycles for your simulation, as well as the directory it's located in on wheeler
