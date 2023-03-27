@@ -20,7 +20,7 @@ Then there are more advanced commands, [available here](https://vim.rtorr.com/)
 
 ## Editing your `.ssh/config`
 
-Once you're comfortable with `vim`, let's edit our ssh configuration. From your home directory, do 
+Once you're comfortable with `vim`, let's edit our ssh configuration. From your home directory on your computer, do 
 
 ```vim .ssh/config```
 
