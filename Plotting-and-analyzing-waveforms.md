@@ -12,7 +12,7 @@ If you run this on wheeler, you'll want to use the latest version of anaconda, b
 Once you have the waveforms for the parameters you're interested in, you can plot the waveforms in an interactive [jupyter](https://jupyter.org/) session on your computer by running  
 
 ```
-jupyter AnalyzeEDGBWaveforms.ipynb
+jupyter notebook AnalyzeEDGBWaveforms.ipynb
 ```
 
 in the terminal, which will open a new jupyter notebook in your browser. If you prefer to work on wheeler, you can open a jupyter notebook on wheeler following [the instructions here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Wheeler#jupyter-notebooks)
