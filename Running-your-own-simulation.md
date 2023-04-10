@@ -70,8 +70,9 @@ Then you can check the progress of your job using
 ```ShowQueue```
 
 or the more advanced commands [here](https://github.com/sxs-collaboration/WelcomeToSXS/wiki/Wheeler#job-manager)
-## PCC Simulations
 
-Specify below the parameters you have chosen, the estimated merger time of your simulation, the estimated number of cycles for your simulation, as well as the directory it's located in on wheeler
+# Checking the initial data
 
-1. Example student, q = 1.0, chi_1 = 0,0,0, chi_2 = 0,0,0, t_merger = 1500 M, cycles = 5 (or something like this!), 
+After your simulation finishes, you can check your simulation directory, going into `Ecc0/ID` (or if you have other `Ecc` directories like `Ecc1`, the one with the highest number) and looking at the `SpEC.out` file. Check that the final line says `BBH_ID.py complete.`
+
+You can check the residual eccentricities by searching for "residual" in the `SpEC.out` file, where you can search in `vim` using the forward slash. As you go down in the file, you'll see that the residual gets smaller and smaller! 
