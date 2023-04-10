@@ -89,7 +89,6 @@ UseMakeColors = yes;
 TensorYlmDataBaseDir = /panfs/ds09/sxs/mokounko/.TensorYlmDB;
 EmailAddresses = m.okounkova@gmail.com;
 MaxMakeThreads = 24;
-TensorYlmDataBaseDir = ~/.TensorYlmDB;
 ```
 
 When compiling SpEC and running tests, it's best to do it on an interactive node, so that you're not clogging up the head node of the cluster. You can get a 24 processor node for 120 minutes by running the command
