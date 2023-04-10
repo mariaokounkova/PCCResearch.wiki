@@ -100,6 +100,14 @@ which will change you from being logged into `username@wheeler` to `username@whe
 
 * Then [finish following these instructions](https://github.com/sxs-collaboration/spec/wiki/Building-SpEC) to compile SpEC
 
+If you ever need remake SpEC, on a compute node in your spec directory, do 
+
+```make allclean -j12```
+
+and then re-compile spec with 
+
+```make parallel```
+
 
 
 
